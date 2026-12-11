@@ -7,6 +7,7 @@
 ## Features
 
 - Web UI with logdy
+- Set `LOGDY_UI_TITLE` to name the browser tab (logdy ≥ 0.19)
 - Added packages: curl, ca-certificates, tzdata
 
 ## Getting Started
