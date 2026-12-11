@@ -15,8 +15,7 @@ RUN apk add --no-cache \
 	tzdata
 	
 # logdy
-RUN curl -L https://github.com/logdyhq/logdy-core/releases/latest/download/logdy_linux_${TARGETARCH} -o /usr/local/bin/logdy \
-  && chmod +x /usr/local/bin/logdy
+ADD --chmod=755 https://github.com/logdyhq/logdy-core/releases/latest/download/logdy_linux_${TARGETARCH} /usr/local/bin/logdy
   
 COPY --parents docker/./* /
   
